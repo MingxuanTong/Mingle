@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+/* RunAPP — UI/UX Pro Max tokens (light, fitness / community) */
+@theme {
+  --font-sans: 'Barlow', ui-sans-serif, system-ui, sans-serif;
+  --font-heading: 'Barlow Condensed', ui-sans-serif, system-ui, sans-serif;
+  --color-runapp-primary: #f97316;
+  --color-runapp-primary-hover: #ea580c;
+  --color-runapp-accent: #22c55e;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    background: #f1f5f9;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
